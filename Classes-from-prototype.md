@@ -86,6 +86,7 @@ Topic
 
 
 FYPEvent
+
     -title varchar(250) (Example: FYP Signoff)
     -description varchar(250) (Example: You must get FYP sign off to complete this step)
     -start_date timestamp
