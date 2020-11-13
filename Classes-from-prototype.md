@@ -33,8 +33,9 @@ Admin
     Faculty
     Admin
 
-
+These are only sudo classes and not the actual schema, only here to give an idea of what the fields are.
 #### Classes
+
 Profile (Links to a User)
     -user_id int FK
 	-address varchar(250)
@@ -75,8 +76,8 @@ Request
 
 Topic
 
-    -Title NOT NULL
-    -Body NOT NULL
+    -Title varchar(250) NOT NULL
+    -body TEXT NOT NULL
     -supervisor_id int FK (Faculty aka the supervisor)
     -timestamp timestamp
     -qca float DEFAULT 2.0 required at least
