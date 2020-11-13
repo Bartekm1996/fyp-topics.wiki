@@ -37,6 +37,7 @@ These are only sudo classes and not the actual schema, only here to give an idea
 #### Classes
 
 Profile (Links to a User)
+
     -user_id int FK
 	-address varchar(250)
 	-name varchar(100)
