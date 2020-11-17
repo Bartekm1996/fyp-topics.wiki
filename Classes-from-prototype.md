@@ -89,7 +89,7 @@ FYPEvent
 
     -title varchar(250) (Example: FYP Signoff)
     -description varchar(250) (Example: You must get FYP sign off to complete this step)
-    -start_date timestamp
+    -start_date timestamp <-- we can use this to show the position of the item on the timeline
     -end_date timestamp
     -event_grade float
     -finished_grade float grade(60/100) 14/20 etc
