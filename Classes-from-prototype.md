@@ -93,12 +93,12 @@ FYPEvent
     -end_date timestamp
     -event_grade float
     -finished_grade float grade(60/100) 14/20 etc
-    -state int (0:Idle, 1:InProgress, 2:Complete)
 
 UserFYPEvent (This is a join table to line the user events)
 
     -user_id int FK
     -fypevent_id int FK
+    -state int (0:Idle, 1:InProgress, 2:Complete)
     -timestamp timestamp
 
 Progress
