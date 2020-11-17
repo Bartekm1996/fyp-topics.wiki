@@ -104,6 +104,5 @@ UserFYPEvent (This is a join table to line the user events)
 Progress
 
     -user_id int FK
-    -user_fypevent_id  int FK (Links events to a student. Project Proposal, Project Presentation etc)
-    -current_fypevent_id int FK (FYPEvent)
+    -user_fypevent_id int FK <--- current state the user is in (refs: UserFYPEvent )
     -last_updated timestamp
