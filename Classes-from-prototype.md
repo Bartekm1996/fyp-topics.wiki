@@ -106,3 +106,10 @@ Progress
     -user_id int FK
     -user_fypevent_id int FK <--- current state the user is in (refs: UserFYPEvent )
     -last_updated timestamp
+
+Document
+
+    -user_id
+    -user_fypevent_id
+    -data <----- base64 of document
+    -timestamp
