@@ -10,7 +10,6 @@ Student
     My Progress
     Messages
     FYP Topics
-    Supervisors
     Login/Logout
 
 Faculty
