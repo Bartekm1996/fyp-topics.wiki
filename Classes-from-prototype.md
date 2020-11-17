@@ -91,20 +91,22 @@ FYPEvent
     -description varchar(250) (Example: You must get FYP sign off to complete this step)
     -start_date timestamp <-- we can use this to show the position of the item on the timeline
     -end_date timestamp
-    -event_grade float
-    -finished_grade float grade(60/100) 14/20 etc
+    -event_grade float <-- 20% 30% etc. We define these when system is implemented
 
-UserFYPEvent (This is a join table to line the user events)
+
+FYPEventState (This is a join table to line the user events)
 
     -user_id int FK
     -fypevent_id int FK
-    -state int (0:Idle, 1:InProgress, 2:Complete)
-    -timestamp timestamp
+    -state int (0:Idle, 1:InProgress, 2:Complete) <--- if in state 2 then this stage is complete
+    -finished_grade float grade(60/100) 14/20 etc <---- set by the supervisor when student has completed a stage
+    -started_on
+    -completed_on timestamp
 
 Progress
 
     -user_id int FK
-    -user_fypevent_id int FK <--- current state the user is in (refs: UserFYPEvent )
+    -fypevent_state_id int FK <--- current state the user is in (refs: UserFYPEvent )
     -last_updated timestamp
 
 Document
